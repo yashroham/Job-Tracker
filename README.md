@@ -1,6 +1,8 @@
 # Job Tracker
 
 A responsive job tracking application built with React.js and a REST API to manage and monitor job applications.
+Implemented component-based architecture with reusable React components for maintainable
+code.
 
 ## Features
 
